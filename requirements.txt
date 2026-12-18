@@ -6,7 +6,7 @@ google-genai
 pandas
 plotly
 python-dotenv
-pytest
 torch
 transformers
-sentencepiecescikit-learn
+sentencepiece
+scikit-learn
